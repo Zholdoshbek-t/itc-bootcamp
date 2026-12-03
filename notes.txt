@@ -5,3 +5,6 @@ Fourth line
 Fifth line
 Stop!
 Fetch example
+A
+B
+C
