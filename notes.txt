@@ -8,3 +8,7 @@ Fetch example
 A
 B
 C
+D
+E
+F
+G
